@@ -16,3 +16,7 @@ build/
 # ОС
 .DS_Store
 Thumbs.db
+# Файлы баз данных
+*.db
+*.sqlite
+*.sqlite3
